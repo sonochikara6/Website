@@ -1,0 +1,56 @@
+:root {
+    --bg: #ffffff;
+    --text: #1a1a1a;
+    --accent: #007AFF; /* Apple-style Blue */
+    --gray: #f2f2f7;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.card {
+    max-width: 600px;
+    width: 100%;
+    padding: 40px;
+    border-radius: 20px;
+    background: var(--gray);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* The "Hustle" Container */
+#game-area {
+    height: 300px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+    background: white;
+    margin: 20px 0;
+}
+
+#target-btn {
+    position: absolute;
+    padding: 12px 24px;
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: transform 0.1s ease;
+}
+
+/* Meditation Timer Style */
+#timer-display {
+    font-size: 3rem;
+    font-weight: 200;
+    text-align: center;
+    margin: 20px 0;
+    color: var(--accent);
+}
